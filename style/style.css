@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #dddddd;
+}
+
+footer {
+    background-color: rgb(59, 59, 230);
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title h1{
+    text-transform: uppercase;
+    color: #dddddd;
+}
+
+.admin {
+    margin-right: 20px;
+    margin-top: 5px;
+    place-items: center;
+}
+
+.admin img{
+    height: 60px;
+    width: 60px;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+
+.admin p {
+    text-transform: capitalize;
+    font-size: 15px;
+    font-weight: bold;
+    color: #dddddd;
+}
+
+nav {
+    background-color: rgb(51, 48, 48);
+    width: 30vh;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+}
+
+nav ul {
+    list-style-type: none;
+    margin-top: 15vh;
+    width: 100%;
+    float: left;
+}
+
+nav ul li {
+
+    text-align: center;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px 15px;
+    color: #fff;
+    display: block;
+    background-color: rgb(29, 28, 28);
+    border: 1px solid rgb(51, 48, 48);
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgb(57, 56, 56);
+}
+
+main {
+    float: right;
+    width: 85%;
+    height: auto;
+}
+
+.ds {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.mobil div {
+    background-color:rgb(80, 155, 155);
+    width: 100%;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.mobil {
+    margin-top: 20px;
+    place-items: center;
+    background-color: #fbf1f1;
+    width: 250px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    height: 350px;
+
+}
+
+.mobil p {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+.mobil img {
+    height: 200px;
+    width: 200px;
+}
+
+.mobil h2 {
+    font-weight: normal;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.mobil a {
+    text-decoration: none;
+    color: #dddddd;
+    background-color: rgb(35, 47, 154);
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+.mobil a:hover {
+    background-color: rgb(65, 76, 168);
+}
+
+.remo {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.remo h1 {
+    font-size: 80px;
+    text-transform: capitalize;
+}

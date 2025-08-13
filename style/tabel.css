@@ -1,0 +1,82 @@
+h1 {
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 20px;
+}
+
+.tabel {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: flex-start;
+            margin: 30px 0;
+        }
+
+        .tabel > div {
+            background: #fff;
+            padding: 24px 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            min-width: 380px;
+        }
+
+        table.tabel {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+
+        th, td {
+            padding: 10px 14px;
+            text-align: left;
+        }
+
+        th {
+            background: #1976d2;
+            color: #fff;
+            font-weight: 600;
+            border-bottom: 2px solid #1565c0;
+        }
+
+        tr.isi:nth-child(even) {
+            background: #f5f7fa;
+        }
+
+        tr.isi:hover {
+            background: #e3f2fd;
+            transition: background 0.2s;
+        }
+
+        .inputa {
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            margin-right: 2px;
+        }
+
+        .inputa.e {
+            background: #ffeb3b;
+            color: #333;
+        }
+
+        .inputa.d {
+            background: #e57373;
+            color: #fff;
+        }
+
+        .tambah a {
+            display: inline-block;
+            background: #43a047;
+            color: #fff;
+            padding: 7px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-bottom: 12px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .tambah a:hover {
+            background: #388e3c;
+        }

@@ -1,0 +1,36 @@
+h1 {
+    text-transform: capitalize;
+    padding-bottom: 20px;
+}
+
+.abt {
+    margin-top: 30px;
+    place-items: center;
+}
+
+.tt {
+    height: 125px;
+    width: 125px;
+    margin-bottom: 20px;
+}
+
+.md {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.md img {
+    height: 50px;
+    width: 50px;
+    margin-right: 5px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.md a {
+    text-decoration: none;
+    color: rgb(104, 104, 219);
+}
